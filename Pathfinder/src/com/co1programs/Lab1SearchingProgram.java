@@ -1,4 +1,4 @@
-package khalil.java;
+package com.co1programs;
 
 public class Lab1SearchingProgram 
 {
